@@ -25,6 +25,11 @@ body {
   font-size: 22px;
   font-weight: bold;
   color: #2dd4bf;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.12);
 }
 
 .nav-links a {
@@ -33,13 +38,15 @@ body {
   margin: 0 12px;
   padding: 6px 12px;
   border-radius: 6px;
-  transition: background-color 0.2s ease;
+  display: inline-block;
+  transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 .nav-links a.active,
 .nav-links a:hover {
   background-color: #0d9488;
   color: #ffffff;
+  transform: translateY(-4px) scale(1.05);
 }
 
 .nav-actions {
@@ -53,6 +60,12 @@ body {
   border-radius: 6px;
   background-color: #334155;
   color: #ffffff;
+  transition: transform 0.3s ease;
+}
+
+.search-box:focus {
+  outline: 2px solid #2dd4bf;
+  transform: scale(1.05);
 }
 
 .search-box::placeholder {
@@ -66,12 +79,16 @@ body {
   border: none;
   border-radius: 6px;
   cursor: pointer;
-  transition: transform 0.2s ease, background-color 0.2s ease;
+  transition: transform 0.3s ease, background-color 0.3s ease;
 }
 
 .login-btn:hover {
   background-color: #0f766e;
-  transform: scale(1.04);
+  transform: scale(1.1);
+}
+
+.login-btn:active {
+  transform: scale(0.92);
 }
 
 /* Main Container */
@@ -116,7 +133,7 @@ body {
   color: #334155;
   border-radius: 6px;
   font-size: 14px;
-  transition: transform 0.2s ease, background-color 0.2s ease;
+  transition: transform 0.3s ease, background-color 0.3s ease;
 }
 
 .category-list a.active,
@@ -124,7 +141,7 @@ body {
   background-color: #ccfbf1;
   color: #0f766e;
   font-weight: bold;
-  transform: translateX(4px);
+  transform: translateX(12px);
 }
 
 /* Main Content */
@@ -144,8 +161,6 @@ body {
   margin-bottom: 25px;
   background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsvBTF1OjIKWpX3TYfRz7GwIxPWc9t7HXue8vAk8y6qA&s=10);
   background-size: cover;
-  
-
 }
 
 .hero-text h1 {
@@ -168,11 +183,12 @@ body {
   text-decoration: none;
   font-weight: bold;
   font-size: 14px;
-  transition: transform 0.2s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .hero-btn:hover {
-  transform: translateY(-2px);
+  transform: translateY(-4px) scale(1.08);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
 }
 
 .hero-image {
@@ -180,6 +196,11 @@ body {
   letter-spacing: 8px;
   background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcfELUsUyMs2NiGKggU5zOTSRtp-HCHWl-hTeHWMxRPw&s=10);
   background-size: cover;
+  transition: transform 0.4s ease;
+}
+
+.hero:hover .hero-image {
+  transform: scale(1.08) rotate(2deg);
 }
 
 /* Product Grid */
@@ -196,11 +217,13 @@ body {
   padding: 16px;
   position: relative;
   text-align: left;
-  transition: transform 0.2s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.15);
+  border-color: #0d9488;
 }
 
 .card.featured {
@@ -216,6 +239,7 @@ body {
   font-size: 11px;
   padding: 3px 8px;
   border-radius: 10px;
+  z-index: 1;
 }
 
 .wishlist {
@@ -225,12 +249,13 @@ body {
   font-size: 18px;
   color: #64748b;
   cursor: pointer;
-  transition: transform 0.2s ease, color 0.2s ease;
+  z-index: 1;
+  transition: transform 0.3s ease, color 0.3s ease;
 }
 
 .wishlist:hover {
   color: #ef4444;
-  transform: scale(1.2);
+  transform: scale(1.5) rotate(15deg);
 }
 
 .product-img {
@@ -242,48 +267,53 @@ body {
   justify-content: center;
   font-size: 48px;
   margin: 18px 0 12px 0;
+  transition: transform 0.35s ease;
+}
+
+.card:hover .product-img {
+  transform: scale(1.12) rotate(-3deg);
 }
 
 .apple {
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyJ9cajTe7r5H1Py-afrHvn2QSNqBdresr9Vt1KAufWA&s=10);
-    background-size: cover;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyJ9cajTe7r5H1Py-afrHvn2QSNqBdresr9Vt1KAufWA&s=10);
+  background-size: cover;
 }
 
 .iphone {
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmc0xcfdpfOIKNp3Dm2XHgixD_Wa88DDbPP9Zu7CUcKQ&s=10);
-    background-size: cover;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmc0xcfdpfOIKNp3Dm2XHgixD_Wa88DDbPP9Zu7CUcKQ&s=10);
+  background-size: cover;
 }
 
 .sony {
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL4B3fO8eZcrT7sLvvmowd6heKubMZCl8g7J0mZPD9mQ&s=10);
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL4B3fO8eZcrT7sLvvmowd6heKubMZCl8g7J0mZPD9mQ&s=10);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
 }
 
 .watch {
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSlpPjXrIhvRxMUSrshOgXbCb5mNgAjzvXlSA6Z8inqQ&s=10);
-    background-size: cover;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSlpPjXrIhvRxMUSrshOgXbCb5mNgAjzvXlSA6Z8inqQ&s=10);
+  background-size: cover;
 }
 
 .airpods {
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAnyLwFTI0LqQK7p3FhhPyyQp2DQwH5kf5lOWmhSbN0Q&s=10);
-    background-size: cover;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAnyLwFTI0LqQK7p3FhhPyyQp2DQwH5kf5lOWmhSbN0Q&s=10);
+  background-size: cover;
 }
 
 .ps5 {
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT83NRw3f1RUkx7oIghICmS1P3tyq3e-Inx-fzPRi5Vqw&s=10);
-    background-size: cover;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT83NRw3f1RUkx7oIghICmS1P3tyq3e-Inx-fzPRi5Vqw&s=10);
+  background-size: cover;
 }
 
 .ipad {
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoxYDUVPbXIuud4XuOqkjfAU_5DuHALVb8lVnKXNDsLQ&s=10);
-    background-size: cover;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoxYDUVPbXIuud4XuOqkjfAU_5DuHALVb8lVnKXNDsLQ&s=10);
+  background-size: cover;
 }
 
 .mouse {
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXh5w_8apXXsf_CUSvTiVHb8SxKF-5LLWccnfDk6gxTA&s=10);
-    background-size: cover;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXh5w_8apXXsf_CUSvTiVHb8SxKF-5LLWccnfDk6gxTA&s=10);
+  background-size: cover;
 }
 
 .card h4 {
@@ -315,7 +345,7 @@ body {
   color: #ffffff;
   font-size: 13px;
   cursor: pointer;
-  transition: transform 0.2s ease, background-color 0.2s ease;
+  transition: transform 0.25s ease, background-color 0.25s ease;
 }
 
 .btn-primary {
@@ -324,7 +354,7 @@ body {
 
 .btn-primary:hover {
   background-color: #0f766e;
-  transform: scale(1.03);
+  transform: translateY(-3px) scale(1.05);
 }
 
 .btn-secondary {
@@ -333,7 +363,12 @@ body {
 
 .btn-secondary:hover {
   background-color: #1e293b;
-  transform: scale(1.03);
+  transform: translateY(-3px) scale(1.05);
+}
+
+.btn-primary:active,
+.btn-secondary:active {
+  transform: scale(0.94);
 }
 
 /* Footer */
