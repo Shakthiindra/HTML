@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.hero-section {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+    url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_nwXRLh56MnYsbfShd3n9gfFNpwwKK_HQBJOw1sBJ-Q&s=10);
+  height: 600px;
+  margin: 30px;
+  padding: 25px 40px;
+  background-position: bottom;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: whitesmoke;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-bar a {
+  color: whitesmoke;
+  text-decoration: none;
+  font-size: 15px;
+  font-family: sans-serif;
+  margin-left: 20px;
+}
+
+.hero-title {
+  margin: auto;
+  text-align: center;
+}
+
+.hero-title h4 {
+  font-family: sans-serif;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.hero-title h1 {
+  font-family: serif;
+  font-size: 48px;
+  font-weight: normal;
+}
+
+/* 3 Feature Boxes */
+.main-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.box1,
+.box2,
+.box3 {
+  height: 240px;
+  background-color: #555;
+  background-size: cover;
+  background-position: center;
+  color: whitesmoke;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box1 {
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjH1wZr6q-5VilqcVUxWeljMfxC3Go_-6r09s0EYjz9w&s=10);
+}
+.box2 {
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTORQ-cSCpQVpE6Yggmlnx131R0RalPQDBw06rpUHBV0g&s=10);
+}
+.box3 {
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW6DnptbjwhbfIqZSK-AOVMYJoBfR6MQEgGV_y5gc_9A&s=10);
+}
+
+/* Intro Text Section */
+.main-content {
+  max-width: 800px;
+  margin: 70px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+}
+
+.main-content h2 {
+  font-size: 32px;
+  font-weight: normal;
+}
+
+.main-content button {
+  margin-top: 20px;
+  padding: 10px 24px;
+  background: transparent;
+  border: 1px solid #333;
+  cursor: pointer;
+}
+
+.footer {
+  background-color: #141414;
+  color: #888;
+  text-align: center;
+  padding: 20px;
+  font-family: sans-serif;
+  font-size: 13px;
+}
