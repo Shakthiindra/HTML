@@ -1,0 +1,50 @@
+.bouncing-ball {
+    height: 75px;
+    width: 75px;
+    background-color: gold;
+    border-radius: 50%;
+    animation-name: bounce;
+    animation-iteration-count: infinite;
+    animation-duration: 700ms;
+    animation-timing-function: ease-in;
+    animation-direction: alternate;
+}
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0px);
+    }
+    100% {
+        transform: translateY(200px);
+    }
+}
+
+.loading {
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    animation-name: loading;
+    animation-duration: 500ms;
+    border: 5px solid lightgray;
+    border-top: 5px solid rgb(66, 66, 209);
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    align-self: center; 
+}
+
+.head {
+    display: flex;
+    width: 350px;
+    height: 300px;
+    justify-content: space-around;
+}
+
+@keyframes loading {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
