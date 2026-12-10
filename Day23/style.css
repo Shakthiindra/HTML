@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+}
+.nav-bar {
+  display: flex;
+  background-color: antiquewhite;
+  height: 50px;
+  align-items: center;
+  padding-left: 20px;
+}
+.container {
+  display: flex;
+  gap: 30px;
+  margin: 20px;
+}
+.box {
+  height: 200px;
+  width: 200px;
+  background-color: aquamarine;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 25px;
+}
+/* .rain {
+  margin: 20px;
+} */
+.rainbow-arc {
+  margin: 20px;
+  height: 300px;
+  width: 600px;
+  border-radius: 300px 300px 0 0;
+  background: radial-gradient(
+    circle at 50% 100%,
+    transparent 0%,
+    transparent 35%,
+    violet 35%,
+    indigo 43%,
+    blue 51%,
+    green 59%,
+    yellow 67%,
+    orange 75%,
+    red 83%
+  );
+}
+/* .arc {
+  margin: 20px;
+} */
+.archery-target {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  border: 2px solid #222;
+  margin-left: 10px;
+  background: radial-gradient(
+    circle,
+    /* Gold (Bullseye) */ #ffe600 0%,
+    #ffe600 20%,
+    /* Red */ #e61919 20%,
+    #e61919 40%,
+    /* Blue */ #0099e6 40%,
+    #0099e6 60%,
+    /* Black */ #1a1a1a 60%,
+    #1a1a1a 80%,
+    /* White */ #ffffff 80%,
+    #ffffff 100%
+  );
+}
+.parent {
+    display: flex;
+    gap: 20px;
+}
+
+@media (min-width: 600px) {
+  .container {
+    background-color: beige;
+  }
+}
+@media (max-width: 600px) {
+  .container {
+    background-color: aquamarine;
+    flex-direction: column;
+  }
+  .box1 {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsubI1xnS2EsbFC7IKOtHXy3o2yp5zNGHX8-mLk-0nVw&s);
+    background-size: cover;
+  }
+  .box2 {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYKdPUVc81aC13AcFvnFOP3TqVWZBca30MlkFBZROmHw&s=10);
+    background-size: cover;
+  }
+  .box3 {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwjnB11yFNKSulnqWfKJuDZ_XBFJcEV-tU_aj_dw8sSA&s=10);
+    background-size: cover;
+  }
+  .parent{
+    flex-direction: column;
+  }
+}
+@media(max-width:1180px){
+    .parent{
+        flex-direction: column;
+    }
+}
